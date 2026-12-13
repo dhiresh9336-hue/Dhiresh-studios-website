@@ -1,0 +1,25 @@
+COPY THIS BLOCK into assets/js/games-data.js, after the last game's closing  }
+and put a comma  ,  between the two blocks.
+
+Replace every value with the new game's real details.
+Leave downloadUrl as "" until you have a real, verified https:// link.
+
+  {
+    slug: "YOUR-GAME-SLUG",
+    name: "Your Game Name",
+    packageName: "com.dhireshstudios.yourgame",
+    category: "Category",
+    description: "One or two sentences describing the game.",
+    icon: "assets/images/YOUR-GAME-SLUG/icon.png",
+    featureGraphic: "assets/images/YOUR-GAME-SLUG/feature-graphic.png",
+    downloadUrl: "",
+    downloadLabel: "Download",
+    featured: false
+  }
+
+ALSO ADD these two lines to sitemap.xml (inside <urlset>):
+
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/games/YOUR-GAME-SLUG/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/privacy/YOUR-GAME-SLUG/</loc></url>
+
+(Use your real website address instead of YOUR-USERNAME / YOUR-REPOSITORY.)
