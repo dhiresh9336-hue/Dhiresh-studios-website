@@ -1,0 +1,6 @@
+# Replace the address on the last line with your real website address.
+User-agent: *
+Allow: /
+Disallow: /templates/
+
+Sitemap: https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/sitemap.xml

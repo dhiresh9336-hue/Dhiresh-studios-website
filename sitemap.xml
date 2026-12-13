@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Replace  https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/  with your real website address
+  (the README explains how). When you add a game, add its two pages below.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/games/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/games/ball-dodge-vexelume/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/about/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/privacy/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/privacy/ball-dodge-vexelume/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/support/</loc></url>
+  <url><loc>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/contact/</loc></url>
+</urlset>
